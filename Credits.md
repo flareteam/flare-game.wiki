@@ -14,6 +14,10 @@ Except where noted below, all art and code by [Clint Bellanger](http://clintbell
 
 ## Code
 
+Programmer - Clint Bellanger
+
+* Engine architecture
+
 Programmer - Artur "Zear" Rojek
 
 * Joystick support
@@ -22,6 +26,10 @@ Programmer - Bonbadil
 
 * added Item Stacks
 * cleaned up inventory code
+
+Programmer - Chris Oelmueller
+
+* GetText extractor updates
 
 Programmer - David Bariod
 
@@ -47,6 +55,9 @@ Programmer - Igor Paliychuk
 * Transformation into enemies
 * Display unspent attribute points
 * Animated tiles support
+* Menu configuration
+* Powers Menu redesign
+* Configurable equipment slots
 
 Programmer - Juan PabloTamayo "morris989"
 
@@ -63,6 +74,10 @@ Programmer - Justin Jacobs
 * Faster load screen previews
 * NPCs can be both talkers and vendors
 * Gold autopickup
+* Buff/Debuff menu and animations
+* Menu and Label alignment config options
+* Vendor buyback tab
+* Shared stash
 
 Programmer - Kitano
 
@@ -101,6 +116,9 @@ Programmer - runtime-x86
 Programmer - Stefan Beller
 
 * Isometric rendering optimizations
+* Array to Vector refactoring
+* Sprite sheet packing
+* Various efficiency refactoring
 
 Programmer - Thane "pennomi" Brimhall
 
@@ -460,6 +478,7 @@ Designer - Thane "pennomi" Brimhall
 * (gl) Galacian by Gallaecio
 * (it) Italian by Giovanni Dalla Torre and Andrea Ranaldi
 * (ja) Japanese by Paul Wortmann
+* (nl) Dutch by Bas Doodeman
 * (ru) Russian by Sergey Basalaev
 * (sk) Slovak by Miro Jánošík
 * (sv) Swedish by Andreas Berheim Brudin
