@@ -14,9 +14,15 @@ Except where noted below, all art and code by [Clint Bellanger](http://clintbell
 
 ## Code
 
-Programmer - Clint Bellanger
+Programmer - [Clint Bellanger](http://clintbellanger.net)
 
 * Engine architecture
+
+Programmer - [Anton Golov](http://jesyspa.blogspot.com/)
+
+* Forward declarations in header files
+* Correct TooltipData implementation (Rule of Three)
+* Use const ref strings in function parameters
 
 Programmer - Artur "Zear" Rojek
 
