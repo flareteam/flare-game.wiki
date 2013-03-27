@@ -485,7 +485,7 @@ Designer - Thane "pennomi" Brimhall
 * (it) Italian by Giovanni Dalla Torre and Andrea Ranaldi
 * (ja) Japanese by Paul Wortmann
 * (nl) Dutch by Bas Doodeman
-* (ru) Russian by Sergey Basalaev
+* (ru) Russian by Sergey Basalaev and Evgen Pavlov
 * (sk) Slovak by Miro Jánošík
 * (sv) Swedish by Andreas Berheim Brudin
 * (uk) Ukrainian by Igor Paliychuk
