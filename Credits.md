@@ -8,10 +8,6 @@ Flare's code is released under GNU GPL v3 and the art is released under CC-BY-SA
 
 If you are interested in using any of the game's code or assets under a different license, please contact me or the appropriate artist listed below.
 
-## Main Designer and Project Founder
-
-Except where noted below, all art and code by [Clint Bellanger](http://clintbellanger.net).  
-
 ## Code
 
 Engine code credits can be found at the [Flare Engine project page](https://github.com/clintbellanger/flare-engine/wiki/Credits)
