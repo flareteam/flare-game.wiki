@@ -1,6 +1,4 @@
-## Flare v0.18 Credits
-
-### Programming
+## Programming
 
 * Anton Golov | http://jesyspa.blogspot.com/
 * Artur "Zear" Rojek
@@ -26,7 +24,7 @@
 * Stefan Beller | https://github.com/stefanbeller
 * Thane "pennomi" Brimhall | https://github.com/pennomi
 
-### Art
+## Art
 
 * Blarumyrran
 * Brandon Morris "Augmentality" | http://www.youtube.com/brandon75689
@@ -39,7 +37,7 @@
 * Scrittl
 * Stefan Beller | http://github.com/stefanbeller
 
-### Additional Art
+## Additional Art
 
 Thanks to these artists for releasing reusable open-licensed art
 
@@ -67,14 +65,14 @@ Thanks to these artists for releasing reusable open-licensed art
 * Yughues
 * Zuendholz
 
-### Content
+## Content
 
 * Clint Bellanger | http://clintbellanger.net
 * Justin Jacobs | http://github.com/dorkster
 * Stefan Beller | http://github.com/stefanbeller
 * Thane "pennomi" Brimhall | http://github.com/pennomi
 
-### Distributions
+## Distributions
 
 * Ablu
 * Feillyne
@@ -83,7 +81,7 @@ Thanks to these artists for releasing reusable open-licensed art
 * miffe
 * ... and many others
 
-### Translations
+## Translations
 
 * (be) Belarussian by Mikhail Karalevich
 * (cs) Czech by Nikita Vanku (Zaraka)
@@ -103,7 +101,7 @@ Thanks to these artists for releasing reusable open-licensed art
 * (sv) Swedish by Andreas Berheim Brudin
 * (uk) Ukrainian by Igor Paliychuk
 
-### Full Credits
+## Full Credits
 
 See the full credits listing including per-file attribution online:
 
