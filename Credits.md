@@ -142,6 +142,11 @@ Texture Resource - [The Blender Texture Disc](http://www.tellim.com/texture_cd/)
 * /mods/fantasycore/images/menus/character.png (proficiency icons, [original](http://opengameart.org/content/osare-weapon-icons))
 * /art_src/icons/armory/ (armory icons, [original](http://opengameart.org/content/osare-weapon-icons))
 
+2D Artist - Mikodrak
+
+* License: Public Domain, CC0
+* /mods/fantasycore/images/powers/thunderstrike.png [original](http://opengameart.org/content/2d-spell-effects)
+
 2D Artist - Scrittl
 
 * License: CC-BY 3.0
