@@ -322,6 +322,11 @@ Sound Effects Artist - MaximB
 * License: CC-BY-SA 3.0
 * /mods/fantasycore/soundfx/enemies/goblin(all).ogg ([original](http://opengameart.org/content/drunk-dwarf-voice-pack))
 
+Sound Effects - Blender Foundation
+
+* License: CC-BY 3.0
+* /mods/fantasycore/soundfx/powers/thunder.ogg ([original](http://opengameart.org/content/rockbreaking))
+
 ## Voice Acting
 
 Voice Actor - [Brandon Morris](http://www.youtube.com/brandon75689)
