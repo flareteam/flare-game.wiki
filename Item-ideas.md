@@ -31,6 +31,8 @@ Item design is more than matching every bonus with every slot (which is what I d
 
 For this game's Act I, I'm going to prefer items that have an understated look/description. This isn't a well-supplied adventure location. It's full of hand-made, forgotten, ancient, broken items. I like a tone where good items are rare and coveted, and magic is mild and superstitious. Also keep in mind that this is one hero's journey and not a world-saving story, so items that are flavored too grand will be toned down.
 
+One way to think about basic equipment coverage is to make a list of unique character build someone would want to play. Start them off with beginner gear. Now, for each slot, come up with 2+ awesome upgrades that would be a tough choice between. Upgrade every slot 2-5 times to cover this entire act. Repeat for every character build.
+
 You may be great at item numbers and bad at names/flavors, or vice versa. That's ok! Please help where you can.
 
 Having said all that: post your item ideas below!
