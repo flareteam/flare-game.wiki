@@ -50,6 +50,6 @@ There are many Tarot cards scattered throughout the world available as random dr
 When the user has collected (at least) one of each card, they can give the set to an NPC in exchange for:
 
     "Deck of Spells"
-    When activated, this deck launches a random spell. The deck is never exhausted.
+    When activated, this deck draws a random card, adding it to your inventory. The deck is never exhausted.
     Cooldown: ???
     Flavor: Though the cards in this deck are smudged, frayed and torn, it was meticulously assembled by its wielder.
