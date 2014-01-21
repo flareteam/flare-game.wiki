@@ -39,3 +39,17 @@ Having said all that: post your item ideas below!
 
 -----
 
+## Deck of Spells
+
+There are many Tarot cards scattered throughout the world available as random drops. Each of them behaves as a one-time use scroll. Each individual card has a specific spell associated with it. Example:
+
+    "IX - The Hermit"
+    Consumable
+    Power: Shield
+
+When the user has collected (at least) one of each card, they can give the set to an NPC in exchange for:
+
+    "Deck of Spells"
+    When activated, this deck launches a random spell. The deck is never exhausted.
+    Cooldown: ???
+    Flavor: Though the cards in this deck are smudged, frayed and torn, it was meticulously assembled by its wielder.
