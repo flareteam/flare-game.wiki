@@ -123,3 +123,8 @@ I think from the beginning we need to agree that this game won't be a commercial
 Once we know that we have enough donations to cover the remaining art needed for the game, we'll close the Donate link. Essentially we're not interested in profit.
 
 We may look into an online listing of what each contributor worked on, along with a e.g. flattr/gittip/bitcoin link to show that person appreciation.
+
+
+### Join!
+
+Contact Clint Bellanger: clintbellanger@gmail.com or @clintbellanger on Twitter
