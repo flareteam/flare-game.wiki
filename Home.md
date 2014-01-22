@@ -15,3 +15,4 @@ The guides are my notes as the art director on this project.
 The Idea pages are where we can propose and tweak new game content.
 
 * [Item Ideas](https://github.com/clintbellanger/flare-game/wiki/Item-Ideas) - Help create memorable equipment and magical treasures for the game
+* [Map Ideas](https://github.com/clintbellanger/flare-game/wiki/Map-Ideas)
