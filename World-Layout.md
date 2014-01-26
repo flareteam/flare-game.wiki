@@ -27,7 +27,7 @@ These are zones along the main quest line, along with a list of features.
 * (bridge area) - teleporter
 * (bridge area) 
 * (temple entrance area)
-* 1st dungeon, teleporter
+* 1st temple, teleporter
 * (mines entrance)
 * (mines tunnels and breach, undead miner boss)
 * (deep caves) - teleporter
@@ -36,7 +36,7 @@ These are zones along the main quest line, along with a list of features.
 * (mountain pass) - teleporter
 * (twisty cave passages)
 * (temple entrance area)
-* 2nd dungeon, teleporter
+* 2nd temple, teleporter
 * (probably more grasslands)
 * ???
 * ??? - teleporter
@@ -45,7 +45,7 @@ These are zones along the main quest line, along with a list of features.
 * ??? - teleporter
 * ???
 * (temple entrance area)
-* 3rd dungeon, teleporter
+* 3rd temple, teleporter
 * (probably more caves)
 * ???
 * ??? - teleporter
@@ -54,3 +54,10 @@ These are zones along the main quest line, along with a list of features.
 * ??? - teleporter
 * ??? - Act boss
 * ??? - End sequence
+
+There is a teleporter at each of the three main temples. These temples will be however large they need to be, similar to the multi-winged dungeon areas in the alpha demo (the Averguard and Brothers areas).
+
+Many maps along this main circuit will have optional side quest maps. These side areas will usually be short.
+
+Don't overload the hero with too many directions to explore/remember. Most maps should have max 3 exits, and the player shouldn't ever be more than two forks deep. The exception is the Temples, which can be larger challenging areas that feel contained.
+
