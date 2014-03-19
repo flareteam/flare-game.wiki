@@ -322,7 +322,7 @@ Sound Effects Artist - MaximB
 * License: CC-BY-SA 3.0
 * /mods/fantasycore/soundfx/enemies/goblin(all).ogg ([original](http://opengameart.org/content/drunk-dwarf-voice-pack))
 
-Sound Effects Artist - Chris Castiglione (alienistcog)
+Sound Effects Artist - [Chris Castiglione (alienistcog)](http://www.freesound.org/people/alienistcog/)
 
 * License: CC0
 * /mods/fantasycore/soundfx/environment/bird_twitter_loop.ogg ([original](http://www.freesound.org/people/alienistcog/sounds/125781/))
