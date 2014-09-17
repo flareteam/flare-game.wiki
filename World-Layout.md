@@ -10,11 +10,12 @@ Here are the 36 maps along the main quest line.
 
 ## Major Zones
 
-Zone 12 is the starting area and main town.
+Zone 12 is the starting area and main town.  
+Major relic landmark: Book of the Dead
 
 * 12-1 Arrival [grassland] an unusable teleport circle and a path leading to town.
 * 12-2 Perdition Harbor [grassland] the main town, with the player stash and vendors and quests. teleporter
-* 12-3 Book of the Dead [dungeon] a large chamber with a bookstand in the center.
+* 12-3 Book of the Dead [dungeon] a large chamber with a bookstand in the center. Read to see names of the (recent) dead.
 
 Zone 1 is a green area with patches of goblin villages
 
@@ -28,13 +29,13 @@ Zone 2 is more watery/swampy and starts getting gothic and undead.
 * 2-2 [grassland] creepy woods and graveyard with undead. teleporter
 * 2-3 [grassland] dungeon entrance map, ruined city design
 
-Zone 3 is the First Temple.
-Major artifact: Grave of the Saint
-Major quest item: Gravebloom
+Zone 3 is the First Temple.  
+Major relic landmark: Grave of the Saint   
+Major quest item: Gravebloom  
 
 * 3-1 [dungeon] undead mausoleum, books and histories
 * 3-2 [dungeon] undead dungeon cells, teleporter. Magic trader/teacher NPC in one of the cells.
-* 3-3 [dungeon] undead crypt, large boss room: saint's grave with skeleton boss area. Quest treasure: Gravebloom
+* 3-3 [dungeon] undead crypt, large boss room: saint's grave with knight/guard boss area. Quest treasure: Gravebloom
 
 Zone 4 is an abandoned, haunted mine
 
@@ -48,8 +49,8 @@ Zone 5 is a twisted cavern system
 * 5-2 [grassland] mountain pass area. Expert blacksmith here. Teleporter. This place has a maze-like connection with 5-1.
 * 5-3 [cave] antlion nests. Antlion queen boss (egg room with spawns and boss).
 
-Zone 6 is the Second Temple
-Major artifact: The Red Altar
+Zone 6 is the Second Temple  
+Major relic landmark: The Red Altar  
 Major quest item: Black Quill
 
 * 6-1 [dungeon] wyvern area
@@ -68,13 +69,13 @@ Zone 8 is a minotaur labyrinth homeland
 * 8-2 [dungeon] part of the minotaur labyrinth with 8-1. has a teleporter. 
 * 8-3 [grassland] ruins city, dungeon entrance. Minotaur boss.
 
-Zone 9 is the Third Temple
-Major artifact: Doors to the Underworld
-Major quest item: Sacrificial Knife
+Zone 9 is the Third Temple  
+Major relic landmark: Doors to the Underworld  
+Major quest item: Knife of Sacrifices
 
 * 9-1 [dungeon] Royal castle entrance feeling. Skeletal knights.
 * 9-2 [dungeon] Research halls. Library lined walls. Contains the Doors to the Underworld in one chamber. NPC treasure hunter with high level items
-* 9-3 [dungeon] Lots of teleporting and floating island areas. Skeleton Mages boss! Quest Treasure: Knife of Sacrifices
+* 9-3 [dungeon] Lots of teleporting and floating island areas. Wizard(s) boss! Quest Treasure: Knife of Sacrifices
 
 Zone 10 is the twisty caverns of the Underworld
 
@@ -90,14 +91,12 @@ Zone 11 is the underground fortress containing the final encounter
 
 The quest line:
 
-1. Defeat the skeleton guardian in 3-3 to get the Gravebloom.
-2. Defeat the wyvern at 6-3 to get the Black Quill.
-3. Defeat the skeleton wizard council in 9-3 to get the Knife of Sacrifices
-5. Take the knife to The Red Altar 6-2. The knife replaced with Vial of Your Blood.
-6. Use the gravebloom on the vial to get the Vial of Blood Ink (bring the items to an NPC to mix them)
-7. Take the Vial of Blood Ink and the Black Quill to the Book of the Dead in the starting town, area 12-3.
+1. Defeat the knight/guardian boss in 3-3 to get the Gravebloom.
+2. Defeat the black wyvern boss at 6-3 to get the Black Quill.
+3. Defeat the wizard(s) boss in 9-3 to get the Knife of Sacrifices
+5. Take the knife to The Red Altar 6-2. The knife replaced with Vial of your Blood.
+6. Put the gravebloom in the vial to get the Blood Inkwell
+7. Take the Blood Inkwell and the Black Quill to the Book of the Dead in the starting town, area 12-3.
 8. Write your name in the book.
 9. Now you can use the doors in 9-2 to travel to the Underworld (zones 10-11)
 10. Final confrontation in area 11-3
-
-
