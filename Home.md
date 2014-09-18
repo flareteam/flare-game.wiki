@@ -14,5 +14,8 @@ The guides are my notes as the art director on this project.
 
 The Idea pages are where we can propose and tweak new game content.
 
+* [Build Design](https://github.com/clintbellanger/flare-game/wiki/Build-Design)
+* [Encounter Design](https://github.com/clintbellanger/flare-game/wiki/Encounter-Design)
 * [Equipment Design](https://github.com/clintbellanger/flare-game/wiki/Equipment-Design) - Help create memorable equipment and magical treasures for the game
 * [Map Design](https://github.com/clintbellanger/flare-game/wiki/Map-Design)
+* [Story Design](https://github.com/clintbellanger/flare-game/wiki/Story-Design)
