@@ -8,7 +8,7 @@ This page is for contributors to post spec/build ideas for characters. We'll use
  * *Weak against:* long encounters
 
 **Alchemist**
- * The alchemist's spells are fueled by gold. They also could have a spell (with a long cooldown) to generate "fool's gold" which acts as an alternative resource, but can't be used in trading. Gold-fueled spells should be somewhat stronger than average.
+ * The alchemist's spells are fueled by gold. They also have a passive abilities to enhance gold drops. Gold-fueled spells should be somewhat stronger than average.
  * *Strong when:* the player has lots of gold
  * *Weak when:* the player's gold reserves are low
 
@@ -48,9 +48,9 @@ This page is for contributors to post spec/build ideas for characters. We'll use
  * *Weak because:* Generally low damage output
 
 **Bomber** 
- * Has ability: Create Explosive. The other abilities consume explosives and let the player throw bombs, set a bomb on a timer, and even create seeking bombs. Explosives do a lot of damage, but take a lot of inventory space. Maybe they don't stack or have very small stack limits.
+ * Explosives are available as rare random drops and are also purchasable. They probably come attached with a "throw bomb" power. Bombers, on the other hand, have alternative abilities which consume explosives. These abilities let the player throw cluster bombs, set a bomb on a timer, drop proximity mines, and even create seeking bombs. Explosives do a lot of damage, but take a lot of inventory space. Maybe they don't stack or have very small stack limits.
  * *Strong when:* Lots of explosives available
- * *Weak when:* Can easily run out of explosives
+ * *Weak because:* Can easily run out of explosives
 
 **Shapeshifter**
  * Has several transformations that focus on different combat styles: Offense, Defense, Ranged, etc.
