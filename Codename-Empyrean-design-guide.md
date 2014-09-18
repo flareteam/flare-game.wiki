@@ -1,3 +1,5 @@
+WARNING: this page is slightly out of date, I'm working on an update presently. -Clint
+
 "Empyrean" is the flagship game that ships alongside the Flare 1.x engine. It replaces the alpha demo as the featured game using the fantasycore art set. "Empyrean" is the internal codename for this project until it gets a final title
 
 This guide is the overview of Act I, which we'll create and ship at the same time as Flare 1.0 engine.
