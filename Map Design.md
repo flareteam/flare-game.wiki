@@ -1,4 +1,4 @@
-# Building maps in Tiled
+## Building maps in Tiled
 
 My basic workflow and some tips along the way.
 
@@ -44,6 +44,7 @@ I'm looking for people to help create maps. We'll create sketches and requiremen
 
 You won't be working on an official game map unless I (Clint) have assigned it to you. Contact me (clintbellanger@gmail.com) if you're interested in working on maps in any way. Share your map ideas in the Map Ideas wiki page.
 
-Post map ideas below.
+## Map and area ideas
 
-***
+
+
