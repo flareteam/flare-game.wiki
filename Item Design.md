@@ -1,3 +1,5 @@
+## Guildelines
+
 Every single item should:
 
 * Contribute to the game's lore (via name, flavor, effect, icon, or combination of those)
