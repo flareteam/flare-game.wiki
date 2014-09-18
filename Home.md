@@ -9,11 +9,10 @@ Welcome to the Flare game wiki!
 
 The guides are my notes as the art director on this project.
 
-* [Design Guide](https://github.com/clintbellanger/flare-game/wiki/Codename-Empyrean-design-guide) - Basic summary of the game we're designing and how you can help
-* [Map Guide](https://github.com/clintbellanger/flare-game/wiki/Map-Guide) - Tips on getting the most out of the fantasycore tile sets
+* [Codename Empyrean Design Guide](https://github.com/clintbellanger/flare-game/wiki/Codename-Empyrean-design-guide) - Basic summary of the game we're designing and how you can help
 * [World Layout](https://github.com/clintbellanger/flare-game/wiki/World-Layout) - Official game maps and locations
 
 The Idea pages are where we can propose and tweak new game content.
 
-* [Item Ideas](https://github.com/clintbellanger/flare-game/wiki/Item-Ideas) - Help create memorable equipment and magical treasures for the game
-* [Map Ideas](https://github.com/clintbellanger/flare-game/wiki/Map-Ideas)
+* [Equipment Design](https://github.com/clintbellanger/flare-game/wiki/Equipment-Design) - Help create memorable equipment and magical treasures for the game
+* [Map Design](https://github.com/clintbellanger/flare-game/wiki/Map-Design)
