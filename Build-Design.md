@@ -25,3 +25,13 @@ This page is for contributors to post spec/build ideas for characters. We'll use
  * *Strong against:* slower, high-absorb creatures
  * *Weak against:* fast, high-hp creatures
 
+**Frenzy Mage:**
+ * Wild, unpredictable magic fuels this character. The spells are rapid-fire and powerful, but may fly in any direction, so actually hitting the target is difficult. Maybe have a spell that chains itself every time it hits a creature, so it's devastating against large groups. Maybe also have a large damage range, so it feels like abilities are very random in that regard also.
+ * *Strong against:* large groups
+ * *Weak against:* single targets
+
+**Nuker:**
+ * This character has very powerful AoE spells, but those spells are also dangerous to the player! Use with discretion. The abilities also have a slow cooldown, so the idea is to finish the fight almost before it happens.
+ * *Strongest against:* Large groups of easy enemies
+ * *Weak when:* Played by a careless player
+
