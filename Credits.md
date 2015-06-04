@@ -253,6 +253,9 @@ Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/q
 * /mods/fantasycore/soundfx/enemies/skeleton_phys.ogg ([original](http://opengameart.org/content/ghost-breath))
 * /mods/fantasycore/soundfx/enemies/antlion_phys.ogg ([original](http://opengameart/org/content/insect-or-alien-scream-short))
 * /mods/fantasycore/soundfx/flying_loot.ogg ([original](http://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes))
+* /mods/fantasycore/soundfx/powers/arrow_wall.ogg ([original](http://opengameart.org/content/wood-wobbling-rattling))
+* License: CC-BY-SA 3.0
+* /mods/fantasycore/soundfx/powers/shoot.ogg ([original 1](http://opengameart.org/content/arrow-hit-twang), [original 2](http://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes))
 
 Sound Effects Artist - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689)
 
