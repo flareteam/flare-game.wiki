@@ -330,6 +330,16 @@ Sound Effects Artist - [Chris Castiglione (alienistcog)](http://www.freesound.or
 * License: CC0
 * /mods/fantasycore/soundfx/environment/bird_twitter_loop.ogg ([original](http://www.freesound.org/people/alienistcog/sounds/125781/))
 
+Sound Effects Artist - spookymodem
+
+* License: CC-BY 3.0
+* /mods/fantasycore/soundfx/environment/teleporter.ogg ([original](http://opengameart.org/content/magic-smite))
+
+Sound Effects Artist - [Justin Jacobs (dorkster)](http://dorkster.github.io)
+
+* License: CC-BY-SA 3.0
+* /mods/fantasycore/soundfx/environment/stairs.ogg ([original](http://opengameart.org/content/stone-stair-steps))
+
 Sound Effects - Blender Foundation
 
 * License: CC-BY 3.0
