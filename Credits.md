@@ -70,6 +70,10 @@ Engine code credits can be found at the [Flare Engine project page](https://gith
 * /art_src/characters/trader/ ([original](http://opengameart.org/content/undead-male))
 * /mods/fantasycore/images/npcs/wandering_trader1 and 2.png (renders of the above)
 
+3D Modeler - [VWolfdog](http://opengameart.org/users/vwolfdog)
+
+* License: CC-BY 3.0
+* /mods/empyrean_campaign/images/enemies/skeleton_knight_boss.png ([original](http://opengameart.org/content/flare-skeleton-mod-skeletal-knight)
 3D Modeler - Zuendholz
 
 * License: CC0
@@ -154,10 +158,17 @@ Texture Resource - [The Blender Texture Disc](http://www.tellim.com/texture_cd/)
 * /mods/fantasycore/images/menus/bar_hp.png
 * /mods/fantasycore/images/menus/bar_mp.png
 
+2D Artist - [Justin Jacobs (dorkster)](http://dorkster.github.io)
+
+* License: CC-BY-SA 3.0
+* /art_src/icons/icons.xcf (ids: 88, 240, 244)
+* /mods/empyrean_campaign/images/books/book_of_the_dead.png
+
 2D Artist - Justin Nichol
 
 * License: CC-BY-SA 3.0
 * /mods/fantasycore/images/portraits/male*.png and female*.png ([original](http://opengameart.org/content/flare-portrait-pack-number-one))
+* /mods/fantasycore/images/menus/backgrounds/* ([original](http://opengameart.org/content/flare-environment-concept-art-pack-1))
 
 2D Artist - Lamoot
 
