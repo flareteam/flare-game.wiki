@@ -58,6 +58,11 @@ Engine code credits can be found at the [Flare Engine project page](https://gith
 * License: Public Domain
 * /art_src/icons/key.blend ([original](http://opengameart.org/content/key-collection))
 
+3D Modeler - [rubberduck](http://opengameart.org/users/rubberduck)
+
+* License: CC-BY-SA 3.0, GPL 3.0
+* mods/empyrean_campaign/images/tilesets/tileset_snowplains.png ([original](http://opengameart.org/content/isometric-snow-tileset-flare))
+
 3D Modeler - [Samuel Moxham](http://opengameart.org/users/nosweat)
 
 * License: Public Domain, CC0
