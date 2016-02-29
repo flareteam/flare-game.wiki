@@ -185,6 +185,13 @@ Texture Resource - [The Blender Texture Disc](http://www.tellim.com/texture_cd/)
 * /mods/fantasycore/images/menus/buttons/listbox_default.png ([original](http://opengameart.org/content/rpg-gui-construction-kit-v10))
 * /mods/fantasycore/images/menus/buttons/slider_default.png ([original](http://opengameart.org/content/rpg-gui-construction-kit-v10))
 
+## Fonts
+
+* License: MIT (X11)
+* /mods/empyrean_campaign/fonts/TexturaLiberaTenuisX-Bold.otf ([original](https://fontlibrary.org/en/font/textura-libera))
+* License: OFL (SIL Open Font License)
+* /mods/empyrean_campaign/fonts/AlexBrush-Regular-OTF.otf ([original](https://fontlibrary.org/en/font/alex-brush), additional Polish glyphs by Pawonashi)
+
 ## Concept Art
 
 Concept Artist - [Jessica "Zeldyn" Cox](http://zeldyn.deviantart.com)
