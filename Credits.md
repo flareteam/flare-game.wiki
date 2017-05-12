@@ -228,16 +228,20 @@ Music Composer - [remaxim](http://opengameart.org/users/remaxim)
 * /mods/fantasycore/music/battle_theme.ogg ([original](http://opengameart.org/content/battle-theme))
 * /mods/fantasycore/music/boss_theme.ogg ([original](http://opengameart.org/content/boss-theme))
 * /mods/fantasycore/music/dungeon_theme.ogg ([original](http://opengameart.org/content/dungeon-theme))
-* /mods/fantasycore/music/magical_theme.ogg ([original](http://opengameart.org/content/magical-theme))
 * /mods/fantasycore/music/overworld_theme.ogg ([original](http://opengameart.org/content/overworld-theme))
 * /mods/fantasycore/music/safe_room_theme.ogg ([original](http://opengameart.org/content/safe-room-theme))
 * /mods/fantasycore/music/town_theme.ogg ([original](http://opengameart.org/content/town-theme))
+
+* License: CC-BY 3.0
+* /mods/fantasycore/music/magical_theme.ogg ([original](http://opengameart.org/content/magical-theme))
 
 Music Composer - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689)
 
 * License: CC-BY-SA 3.0
 * /mods/fantasycore/music/unrest_theme.ogg ([original](http://opengameart.org/content/osare-song-1))
 * /mods/fantasycore/music/title_theme.ogg ([original](http://opengameart.org/content/flare-main))
+
+* License: CC-BY 3.0
 * /mods/fantasycore/music/forest_theme.ogg ([original](http://opengameart.org/content/creepy-forest-f))
 
 ## Sound Effects
@@ -298,10 +302,12 @@ Sound Effects Artist - [Bart K](http://www.opengameart.org)
 
 * License: CC-BY-SA 3.0
 * You must include a link to [OpenGameArt.org](http://opengameart.org) when crediting this to Bart K
-* /mods/fantasycore/soundfx/freeze.ogg ([original](http://opengameart.org/content/ice-spells))
 * /mods/fantasycore/soundfx/burn.ogg ([original](http://opengameart.org/content/spell-4-fire))
 * /mods/fantasycore/soundfx/enemies/zombie_phys.ogg ([original](http://opengameart.org/content/25-spooky-sound-effects))
 * /mods/fantasycore/soundfx/enemies/zombie_ment.ogg ([original](http://opengameart.org/content/25-spooky-sound-effects))
+
+*License: CC0
+* /mods/fantasycore/soundfx/freeze.ogg ([original](http://opengameart.org/content/ice-spells))
 
 Sound Effects Artist - Mike Koenig
 
