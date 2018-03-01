@@ -11,6 +11,7 @@ The guides are my notes as the art director on this project.
 
 * [Codename Empyrean Design Guide](https://github.com/clintbellanger/flare-game/wiki/Codename-Empyrean-design-guide) - Basic summary of the game we're designing and how you can help
 * [World Layout](https://github.com/clintbellanger/flare-game/wiki/World-Layout) - Official game maps and locations
+* [Map-visualization-(graphviz)](https://github.com/clintbellanger/flare-game/wiki/Map-visualization-(graphviz)) - 3-rd party helper tool to visualise map
 
 The Idea pages are where we can propose and tweak new game content.
 
