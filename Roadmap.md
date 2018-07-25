@@ -8,11 +8,11 @@
 
 * [Empyrean Campaign: More item icon variety](https://github.com/clintbellanger/flare-game/issues/759)
 
-* [When starting new game, select random portrait and maybe class](https://github.com/clintbellanger/flare-game/issues/756)
+* ~~[When starting new game, select random portrait and maybe class](https://github.com/clintbellanger/flare-game/issues/756)~~ **done**
 
-* [Empyrean Campaign: Name is not written into Book of the Dead](https://github.com/clintbellanger/flare-game/issues/761)
+* ~~[Empyrean Campaign: Name is not written into Book of the Dead](https://github.com/clintbellanger/flare-game/issues/761)~~ **done**
 
-* [Do not remove finished quests from log](https://github.com/clintbellanger/flare-game/issues/747)
+* ~~[Do not remove finished quests from log](https://github.com/clintbellanger/flare-game/issues/747)~~ **done**
 
 
 ## 1.08
