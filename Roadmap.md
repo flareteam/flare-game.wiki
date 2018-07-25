@@ -6,7 +6,7 @@
 
 * [Add sounds for attacking and destroying cursed grave](https://github.com/clintbellanger/flare-game/issues/758)
 
-* [Empyrean Campaign: More item icon variety](https://github.com/clintbellanger/flare-game/issues/759)
+* ~~[Empyrean Campaign: More item icon variety](https://github.com/clintbellanger/flare-game/issues/759)~~ **done**
 
 * ~~[When starting new game, select random portrait and maybe class](https://github.com/clintbellanger/flare-game/issues/756)~~ **done**
 
