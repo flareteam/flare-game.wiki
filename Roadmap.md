@@ -1,6 +1,6 @@
 ## 1.07
 
-+ A rather sizable engine cleanup (re-scope globals, named constants for function parameters, style fixes, etc.)
++ ~~A rather sizable engine cleanup (re-scope globals, named constants for function parameters, style fixes, etc.)~~ **done**
 
 * ~~[Empyrean Campaign: Flipped arrows in Black Oak City](https://github.com/clintbellanger/flare-game/issues/760)~~  **done**
 
