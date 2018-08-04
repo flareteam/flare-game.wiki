@@ -4,7 +4,7 @@
 
 * ~~[Empyrean Campaign: Flipped arrows in Black Oak City](https://github.com/clintbellanger/flare-game/issues/760)~~  **done**
 
-* [Add sounds for attacking and destroying cursed grave](https://github.com/clintbellanger/flare-game/issues/758)
+* ~~[Add sounds for attacking and destroying cursed grave](https://github.com/clintbellanger/flare-game/issues/758)~~ **done**
 
 * ~~[Empyrean Campaign: More item icon variety](https://github.com/clintbellanger/flare-game/issues/759)~~ **done**
 
