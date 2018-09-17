@@ -16,7 +16,8 @@
 
 ## 1.08
 
-* ~~Various bug fixes~~
+* ~~Various bug fixes~~ **done**
+
 ## 1.09
 
 * Get [rubberduck's latest art](https://opengameart.org/forumtopic/new-potential-art-for-flare) into flare-game
