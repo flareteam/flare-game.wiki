@@ -14,8 +14,10 @@
 
 * ~~[Do not remove finished quests from log](https://github.com/clintbellanger/flare-game/issues/747)~~ **done**
 
-
 ## 1.08
+
+* ~~Various bug fixes~~
+## 1.09
 
 * Get [rubberduck's latest art](https://opengameart.org/forumtopic/new-potential-art-for-flare) into flare-game
 
@@ -25,6 +27,6 @@
 
 * More NPC models? The new town will need some variety
 
-## 1.09
+## 1.10
 
 * New enemy types with models?
