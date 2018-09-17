@@ -3,6 +3,7 @@ Welcome to the Flare game wiki!
 ### General
 
 * [Credits](https://github.com/clintbellanger/flare-game/wiki/Credits) - Full attribution for Flare sources and art
+* [Roadmap](https://github.com/clintbellanger/flare-game/wiki/Roadmap) - Future plans for flare-engine and flare-game
 
 
 ### For Creators
