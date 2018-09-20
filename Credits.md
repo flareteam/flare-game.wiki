@@ -10,7 +10,7 @@ If you are interested in using any of the game's code or assets under a differen
 
 ## Code
 
-Engine code credits can be found at the [Flare Engine project page](https://github.com/clintbellanger/flare-engine/wiki/Credits)
+Engine code credits can be found at the [Flare Engine project page](https://github.com/flareteam/flare-engine/wiki/Credits)
 
 ## 3D Art
 
