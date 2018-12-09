@@ -20,14 +20,16 @@
 
 ## 1.09
 
+* ~~Create crafting resources and crafting interface~~ **done**
+
+## 1.10
+
 * Get [rubberduck's latest art](https://opengameart.org/forumtopic/new-potential-art-for-flare) into flare-game
 
 * Create new map(s) for the first major town and of campaign expansion
 
-* Create crafting resources and crafting interface
+* New enemy types with models?
 
 * More NPC models? The new town will need some variety
 
-## 1.10
-
-* New enemy types with models?
+* More crafting resources
