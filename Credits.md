@@ -108,6 +108,13 @@ Texture Artist - [D. Sharon Pruitt](http://www.flickr.com/photos/pinksherbet/)
 * /art_src/characters/hero/light.blend (leather texture, [original](http://www.flickr.com/photos/pinksherbet/3005071597/))
 * /art_src/icons/artifacts/belt.blend (leather texture, [original](http://www.flickr.com/photos/pinksherbet/3005071597/))
 
+Texture Artist - Justin Nichol
+* License: CC-BY-SA 3.0
+* /art_src/characters/wyvern/wyvern_diffuse_air.png
+* /art_src/characters/wyvern/wyvern_diffuse_earth.png
+* /art_src/characters/wyvern/wyvern_diffuse_fire.png
+* /art_src/characters/wyvern/wyvern_diffuse_water.png
+
 Texture Artist - p0ss
 
 * License: CC-BY 3.0
