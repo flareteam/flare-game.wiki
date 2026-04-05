@@ -285,7 +285,7 @@ Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/q
 * /mods/fantasycore/soundfx/sword.ogg ([original](http://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes))
 * /mods/fantasycore/soundfx/door_open.ogg ([original](http://opengameart.org/content/door-open-door-close))
 * /mods/fantasycore/soundfx/enemies/skeleton_phys.ogg ([original](http://opengameart.org/content/ghost-breath))
-* /mods/fantasycore/soundfx/enemies/antlion_phys.ogg ([original](http://opengameart/org/content/insect-or-alien-scream-short))
+* /mods/fantasycore/soundfx/enemies/antlion_phys.ogg ([original](http://opengameart.org/content/insect-or-alien-scream-short))
 * /mods/fantasycore/soundfx/flying_loot.ogg ([original](http://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes))
 * /mods/fantasycore/soundfx/powers/arrow_wall.ogg ([original](http://opengameart.org/content/wood-wobbling-rattling))
 * License: CC-BY-SA 3.0
